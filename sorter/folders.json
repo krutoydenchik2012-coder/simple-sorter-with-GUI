@@ -1,0 +1,10 @@
+{
+  "images": [".png", ".jpg", ".jpeg", ".gif",".webp"],
+  "videos": [".mp4", ".mov", ".avi"],
+  "documents": [".pdf", ".docx", ".txt", ".htm"],
+  "music": [".mp3", ".wav", ".flac"],
+  "programs": [".exe", ".app", ".apk", ".msi", ".bat", ".cmd", ".bin", ".run", ".jar", ".sh", ".msix"],
+  "archives": [".zip", ".rar", ".7z", ".tar" ],
+  "torrent_files": [".torrent"],
+  "folders": ["FOLDER"]
+}
