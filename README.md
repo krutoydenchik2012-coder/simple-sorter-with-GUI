@@ -13,4 +13,4 @@ This project was created to simplify file management and to gain practical exper
 
 ## How to install:
 
-Download .exe file in "dowload" folder (setup.exe)
+Downloader sorter\dist\sorter.exe
